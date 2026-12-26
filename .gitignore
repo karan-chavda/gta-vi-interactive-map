@@ -1,0 +1,8 @@
+cache/
+__pycache__/
+.vercel/
+public/
+.env
+.env.*
+*.pyc
+.DS_Store
