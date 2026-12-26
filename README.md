@@ -10,6 +10,10 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-ffc189?style=for-the-badge&logo=javascript&logoColor=24153d&labelColor=24153d)
 ![Leaflet](https://img.shields.io/badge/Leaflet-1.9.4-d98acb?style=for-the-badge&logo=leaflet&logoColor=white&labelColor=24153d)
 
+[![Launch map](https://img.shields.io/badge/EXPLORE_LEONIDA-LIVE_MAP-ff91b4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=24153d)](https://gta-vi-interactive-map.vercel.app/)
+
+**[Launch the interactive map ↗](https://gta-vi-interactive-map.vercel.app/)**
+
 *Unofficial fan-made map viewer · Built by [Karan Chavda](https://github.com/karan-chavda)*
 
 [Explore features](#the-experience) · [Run locally](#get-behind-the-wheel) · [Technical design](#under-the-hood) · [Credits](#credits--disclaimer)
